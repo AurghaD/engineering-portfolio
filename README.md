@@ -24,4 +24,4 @@ The design started as this 1st-gear stage, with two 24-to-48-tooth pairs giving 
 
 **Checked in CAD:** Inventor found no overlapping parts in neutral or in any of the four gears. Strength and print fits still have to be tested on real parts.
 
-**Credits:** I modelled the shafts, bearing carrier, main plate shapes, the 48-tooth output gear and the teeth on the other 1st-gear gears. I used Claude (AI) for the layout, the shifting parts, the remaining gears and the final assembly.
+**Credits:** I modelled the shafts, bearing carrier, main plate shapes, the 48-tooth output gear and the teeth on the other 1st-gear gears. 
